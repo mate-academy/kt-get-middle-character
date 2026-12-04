@@ -4,5 +4,7 @@ package mate.academy
 // and returns middle character (or characters) as a string
 
 fun getMiddleString(originalString: String): String {
-    return ""
+    if (originalString.isEmpty()) return ""
+    val len = originalString.length
+    return originalString.substring((len - 1) / 2, len / 2 + 1)
 }
